@@ -1,25 +1,18 @@
-We are **group 15** presenting our poster on March 31st, 2015.
+We are **group 15**.
 
-# [Abstract](https://github.com/lucaswoj/ece457b-project/raw/master/documentation/Abstract.pdf)
+# [[Abstract]]
 
-Wearable technology, such as smart watches, are poised to become a ubiquitous consumer product. Many user interface paradigms still need to be rethought for these devices to accommodate their small screens and limited input methods.
+# [[Literature]]
 
-Voice commands may be part of the solution, but there are many situations where they are ineffective, due to privacy, politeness, or excessive background noise.
-Hand and arm gesture recognition is another ideal input method for smart watches. Though less expressive than voice commands, these movements are relatively private and they are a natural way to communicate with the environment.
+# Meetings
 
-There are presently no publicly available gesture recognition solutions for off­the­shelf smart watches, though theories and interface ideas have been prototyped with other sensors such as Microsoft Kinect or custom ultra­sound detection systems [1] [3].
-
-The potential applications of this technology are far­reaching, from seamless control of Internet­of­things devices to accessibility for visually impaired users [2].
-
-We have acquired a LG G Watch and a Nexus 5 phone to record gesture data via a simple, custom­built Android application. Data collected from the watch’s accelerometer, magnetometer, and gyroscope will be used to train a neural network to classify a set of simple gestures. We will compare the accuracy and performance of our classifier against similar gesture recognition systems in the research community.
-
- 1. http://groups.csail.mit.edu/mug/pubs/Yin2014Thesis.pdf
-￼￼￼￼ 2. https://venturi.fbk.eu/wp-content/uploads/2011/10/A-Smart-Watch-based-Gesture-Recognition-System-for-Assisting-People-with-Visual-Impairments-.pdf
- 3. http://www.technologyreview.com/news/520841/a­gestural­interface­for­s mart­watches/
+ - [[Meeting 2013-3-24]]
 
 # Deliverables
 
-Submit all deliverables as a `.zip` file on Learn
+We are presenting our poster on **March 31st, 2015**.
+
+A deliverables must be submitted as a `.zip` file on [Learn](https://learn.uwaterloo.ca/d2l/lms/dropbox/user/folder_submit_files.d2l?db=60908&grpid=180311&isprv=0&bp=0&ou=180309) on or before noon **April 6, 2015**.
 
 ## Report
 
@@ -34,6 +27,8 @@ Submit all deliverables as a `.zip` file on Learn
  - References
 
 ## Poster
+
+We are presenting our poster on March 31st, 2015.
 
 # Marking Scheme
 
