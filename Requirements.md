@@ -11,5 +11,7 @@
 
 # Group Requirements
 
- - Must identify gestures in real time (soft requirement)
  - Must identify and differentiate between the 16 gestures specified in [One Dollar Recognizer](https://depts.washington.edu/aimgroup/proj/dollar/)
+ - Must identify gestures in real time (soft requirement)
+ - Must run on the phone paired to the watch (soft requirement)
+ - Must be capable of identifying gestures while user is moving (soft requirement)
